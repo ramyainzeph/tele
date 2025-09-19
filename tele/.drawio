@@ -1,0 +1,145 @@
+<mxfile host="65bd71144e">
+    <diagram id="8LgAirHlH7d93STR2dtQ" name="Page-1">
+        <mxGraphModel dx="1061" dy="1864" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="37" value="User" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="354" y="150" width="170" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="38" value="id int&lt;div&gt;email&amp;nbsp;string&amp;nbsp;&lt;/div&gt;&lt;div&gt;password string first_name string last_name string&amp;nbsp;&lt;/div&gt;&lt;div&gt;phone string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_at timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;updated_at timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;deleted_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="37">
+                    <mxGeometry y="26" width="170" height="134" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" value="Role" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="50" y="170" width="140" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" value="&amp;nbsp;id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;name string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;description&amp;nbsp;&amp;nbsp;&amp;nbsp; string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp; created_at&amp;nbsp;timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp; updated_at&amp;nbsp;timestamp" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="39">
+                    <mxGeometry y="26" width="140" height="104" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="User Role" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="30" y="410" width="140" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="42" value="&amp;nbsp;id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;user_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;role_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;created_at timestamp updated_at&amp;nbsp;&amp;nbsp;timestamp" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="41">
+                    <mxGeometry y="26" width="140" height="94" as="geometry"/>
+                </mxCell>
+                <mxCell id="43" value="Token" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="284" y="430" width="140" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="44" value="id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;user_id int&lt;div&gt;token_hash string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;expires_at timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;is_revoked&amp;nbsp;&amp;nbsp;bool&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_at&amp;nbsp;&amp;nbsp;timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;updated_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="43">
+                    <mxGeometry y="40" width="140" height="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="45" value="Customer" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="630" y="140" width="140" height="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="46" value="id int&lt;div&gt;first_name&amp;nbsp;&amp;nbsp;string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;last_name string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;email string&amp;nbsp;&lt;/div&gt;&lt;div&gt;phone string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;pan_number string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;aadhar_number string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;date date_of_birth&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;-string employment_type&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; decimal monthly_income int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_at&amp;nbsp;timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;updated_at&amp;nbsp;&amp;nbsp;timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;deleted_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="45">
+                    <mxGeometry y="26" width="140" height="234" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" value="Customer Address" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="830" y="140" width="160" height="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="id int&lt;div&gt;customer_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;address_type string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;address_line_1 string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;address_line_2 string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;city&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; string&lt;/div&gt;&lt;div&gt;state string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;postal_code string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;country string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;is_primary bool&lt;/div&gt;&lt;div&gt;created_at&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;updated_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="47">
+                    <mxGeometry y="26" width="160" height="204" as="geometry"/>
+                </mxCell>
+                <mxCell id="49" value="Loan App" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="550" y="570" width="210" height="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" value="id int&lt;div&gt;customer_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_by_user_id string&amp;nbsp; application_number string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;loan_type string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;loan_amount&amp;nbsp; &amp;nbsp; &amp;nbsp;decimal&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;tenure_months int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;interest_rate&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; decimal&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;purpose string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;current_status string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;submitted_at&amp;nbsp;timestamp&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_at&amp;nbsp;&amp;nbsp;timestamp&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;updated_at&amp;nbsp;timestamp&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;deleted_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;timestamp&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="49">
+                    <mxGeometry y="26" width="210" height="224" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" value="&amp;nbsp;Status" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="-170" width="140" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="52" value="id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;loan_application_id int&lt;div&gt;changed_by_user_id int&lt;/div&gt;&lt;div&gt;status string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;remarks string&amp;nbsp;&lt;/div&gt;&lt;div&gt;changed_at&amp;nbsp;&amp;nbsp;timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;created_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="51">
+                    <mxGeometry y="26" width="140" height="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="53" value="Call log" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="354" y="-180" width="170" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="54" value="id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;customer_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;user_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;call_type&amp;nbsp; string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;call_direction&amp;nbsp; &amp;nbsp; &amp;nbsp; string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;duration_seconds int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;notes&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;call_outcome&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; string&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;call_date&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_at&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;div&gt;&amp;nbsp;updated_at&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="53">
+                    <mxGeometry y="26" width="170" height="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="55" value="BankStatement" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="860" y="450" width="170" height="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="id int&lt;div&gt;customer_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;bank_name string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;account_number string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;account_type string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;file_name string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;file_path decimal average_balance string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;statement_from&amp;nbsp;&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; date&amp;nbsp;&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;statement_to&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; date&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;uploaded_at&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_at&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;/div&gt;&lt;div&gt;updated_at&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="55">
+                    <mxGeometry y="26" width="170" height="214" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" value="AuditLog" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="660" y="-180" width="140" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="58" value="id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;user_id int&lt;div&gt;entity_type&amp;nbsp; &amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;string&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;entity_id int&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;action bool&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;old_values&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; json&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;new_values&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; json&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;ip_address&amp;nbsp; string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;&amp;nbsp;user_agent&amp;nbsp;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; string&lt;br style=&quot;padding: 0px; margin: 0px;&quot;&gt;created_a&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;t timestamp&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="57">
+                    <mxGeometry y="26" width="140" height="174" as="geometry"/>
+                </mxCell>
+                <mxCell id="59" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.603;exitY=1.011;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="40" target="41">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="370" as="sourcePoint"/>
+                        <mxPoint x="500" y="370" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="60" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.495;exitY=0.995;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="38">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="370" as="sourcePoint"/>
+                        <mxPoint x="160" y="400" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="61" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.666;entryY=-0.022;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="43">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="430" y="310" as="sourcePoint"/>
+                        <mxPoint x="500" y="370" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="62" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.511;entryY=1.005;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="37" target="54">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="110" as="sourcePoint"/>
+                        <mxPoint x="500" y="110" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="63" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.675;entryY=1.021;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="52">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="430" y="140" as="sourcePoint"/>
+                        <mxPoint x="500" y="40" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="64" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.019;entryY=0.953;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.57;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="37" target="58">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="440" y="140" as="sourcePoint"/>
+                        <mxPoint x="500" y="170" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="65" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.471;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="49">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="430" y="310" as="sourcePoint"/>
+                        <mxPoint x="500" y="490" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="66" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.59;exitY=-0.007;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.773;entryY=1.01;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="45" target="54">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="190" as="sourcePoint"/>
+                        <mxPoint x="500" y="190" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="67" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.993;exitY=0.432;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.216;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="46" target="48">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="340" as="sourcePoint"/>
+                        <mxPoint x="500" y="340" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="68" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.519;exitY=1.015;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="46" target="55">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="330" as="sourcePoint"/>
+                        <mxPoint x="500" y="330" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="69" value="" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.915;entryY=1.021;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="45" target="52">
+                    <mxGeometry width="160" relative="1" as="geometry">
+                        <mxPoint x="340" y="140" as="sourcePoint"/>
+                        <mxPoint x="500" y="140" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="70" value="Loan" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+                    <mxGeometry x="385" y="-292" width="50" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
